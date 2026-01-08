@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get Involved</title>
+  <link rel="icon" href="js\get-involved.jpg" type="image/x-icon">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css"
+        crossorigin="anonymous">
+  <style>
+    .success-message {
+      display: none;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 5px;
+      background-color: #2a7f62;
+      color: #fff;
+      text-align: center;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <img src="js\navimage.jpg" alt="HeartShare Logo">
+        <span>HeartShare</span>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="our-work.html">Our Work</a>
+        <a href="donate.html">Donate</a>
+        <a href="get-involved.html">Get Involved</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section volunteer">
+    <div class="container">
+      <h2>Volunteer With Us</h2>
+      <p>Join our mission and make a real impact in your community.</p>
+
+      <div class="success-message" id="successMessage">
+        Form submitted successfully! Thank you for volunteering.
+      </div>
+
+      <form class="volunteer-form" id="volunteerForm" style=" text-align:left">
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your Full Name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Your Email Address" required>
+
+           <label for="phone">Phone</label>
+        <input type="tel" id="phone" placeholder="Your Phone Number"
+               inputmode="numeric" maxlength="10" required>
+        <small>Phone number must be 10 digits</small>
+
+        <label for="notes">Availability / Notes</label>
+        <textarea id="notes" rows="4"
+                  placeholder="When can you volunteer or any notes"></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+  <div class="footer-container">
+    <div class="footer-about">
+    <h3>About HeartShare</h3>
+    <p>We are dedicated to making a difference in the lives of those in need. Each contribution helps us provide essentials, education, and support to under served communities.</p>
+  </div>
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="our-work.html">Our Work</a>
+        <a href="donate.html">Donate</a>
+        <a href="get-involved.html">Get Involved</a>
+      </div>
+<div class="footer-social">
+<h3>Follow Us</h3>
+
+  <a href="#">
+    <i class="fab fa-facebook-f"></i>
+    <span>-Facebook</span>
+  </a>
+
+  <a href="#">
+    <i class="fab fa-twitter"></i>
+    <span>-Twitter</span>
+  </a>
+
+  <a href="#">
+    <i class="fab fa-instagram"></i>
+    <span>-Instagram</span>
+  </a>
+
+  <a href="#">
+    <i class="fab fa-linkedin-in"></i>
+    <span>-LinkedIn</span>
+  </a>
+</div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2025 HeartShare. All Rights Reserved.
+    </div>
+  </footer>
+
+  <script>
+  
+    document.getElementById('phone').addEventListener('input', function () {
+      this.value = this.value.replace(/[^0-9]/g, '');
+    });
+
+    const volunteerForm = document.getElementById('volunteerForm');
+    const successMessage = document.getElementById('successMessage');
+
+    volunteerForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const phone = document.getElementById('phone').value;
+      const phonePattern = /^[0-9]{10}$/;
+
+ 
+      if (!phonePattern.test(phone)) {
+        alert('Phone number must be exactly 10 digits.');
+        return;
+      }
+
+      
+      successMessage.style.display = 'block';
+
+      
+      setTimeout(() => {
+        successMessage.style.display = 'none';
+      }, 5000);
+
+      volunteerForm.reset();
+    });
+  </script>
+</body>
+</html>

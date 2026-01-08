@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HeartShare - Charity Organization</title>
+<link rel="icon" href="js\donation.png" type="image/png">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="logo"><img src="js\navimage.jpg" alt=""><span>HeartShare</span></div>
+    <nav>
+      <a href="index.html" id="nav-home">Home</a>
+      <a href="our-work.html" id="nav-work">Our Work</a>
+      <a href="donate.html" id="nav-donate">Donate</a>
+      <a href="get-involved.html" id="nav-involved">Get Involved</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero fade-in">
+  <h1>Helping People. Changing Lives.</h1>
+  <p>Your small contribution can bring big change. Let’s create hope together.</p>
+  <a href="donate.html" class="btn">Donate Now</a>
+</section>
+
+<section class="about fade-in">
+  <h2 style="text-align: center; padding-top: 40px;">Who We Are</h2>
+  <p style="text-align: center;">HeartShare is a non-profit charity dedicated to supporting underprivileged communities. We focus on food distribution, education assistance, healthcare support, and emergency relief.</p>
+  <div class="about-grid">
+    <div class="about-card"><i class="fas fa-hand-holding-heart"></i><h3>Our Mission</h3><p>No child sleeps hungry and everyone gets equal opportunities.</p></div>
+    <div class="about-card"><i class="fas fa-users"></i><h3>Our Vision</h3><p>A world where kindness, equality, and compassion uplift every life.</p></div>
+    <div class="about-card"><i class="fas fa-seedling"></i><h3>Our Values</h3><p>Transparency, empathy, trust & the belief in giving back.</p></div>
+  </div>
+</section>
+
+<section class="impact fade-in">
+  <div><div class="number">500+</div><div class="label">Projects Completed</div></div>
+  <div><div class="number">1,200+</div><div class="label">Lives Impacted</div></div>
+  <div><div class="number">750+</div><div class="label">Active Volunteers</div></div>
+</section>
+
+<section class="how fade-in">
+  <h2 style="text-align: center; padding-top: 10px;">How We Work</h2>
+  <div class="how-grid">
+    <div class="how-card"><i class="fas fa-search"></i><h3>Identify Needs</h3><p>We analyze communities that need urgent support.</p></div>
+    <div class="how-card"><i class="fas fa-handshake"></i><h3>Team Support</h3><p>Our volunteers coordinate and plan contribution drives.</p></div>
+    <div class="how-card"><i class="fas fa-gift"></i><h3>Deliver Help</h3><p>We distribute essentials, medicines, books, and food supplies.</p></div>
+  </div>
+</section>
+
+<section class="projects fade-in">
+  <h2 style="text-align: center;padding-top: 40px;">Latest Campaigns</h2>
+  <div class="project-grid">
+    <div class="project-card">
+      <img src="https://www.creditfix.co.uk/wp-content/uploads/2020/12/shutterstock_1218132919-scaled.jpg" alt="Feed The Hungry">
+      <div class="project-content">
+        <h3>Feed The Hungry</h3>
+        <p>500+ families provided with food kits every month.</p>
+        <a href="#" class="project-btn">Support Now</a>
+      </div>
+    </div> 
+
+    <div class="project-card">
+      <img src="https://libapps-au.s3-ap-southeast-2.amazonaws.com/accounts/31192/images/Education_Support_Home.png" alt="Child Education Support">
+      <div class="project-content">
+        <h3>Child Education Support</h3>
+        <p>Helping children get books, uniforms & school materials.</p>
+        <a href="#" class="project-btn">Support Now</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="https://www.sriramakrishnahospital.com/wp-content/uploads/2022/05/Importance-of-first-aid.png" alt="Medical Aid">
+      <div class="project-content">
+        <h3>Medical Aid</h3>
+        <p>Essential medicines and checkups for rural villages.</p>
+        <a href="#" class="project-btn">Support Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="cta fade-in" style="text-align: center;padding-top: 40px;">
+  <h2>Your Contribution Can Save Lives</h2>
+  <p>Every rupee you donate brings someone hope, food, and a better tomorrow.</p>
+  <a href="donate.html" class="btn">Make a Donation</a>
+</section>
+
+<footer>
+  <div class="footer-container" >
+    <div class="footer-about">
+    <h3>About HeartShare</h3>
+    <p>We are dedicated to making a difference in the lives of those in need. Each contribution helps us provide essentials, education, and support to under served communities.</p>
+  </div>
+    
+  <div class="footer-links">
+  <h3>Quick Links</h3>
+  <a href="index.html">Home</a>
+  <a href="our-work.html">Our Work</a>
+  <a href="donate.html">Donate</a>
+  <a href="get-involved.html">Get Involved</a>
+  </div>
+    
+  <div class="footer-social">
+<h3>Follow Us</h3>
+
+  <a href="#">
+    <i class="fab fa-facebook-f"></i>
+    <span>-Facebook</span>
+  </a>
+
+  <a href="#">
+    <i class="fab fa-twitter"></i>
+    <span>-Twitter</span>
+  </a>
+
+  <a href="#">
+    <i class="fab fa-instagram"></i>
+    <span>-Instagram</span>
+  </a>
+
+  <a href="#">
+    <i class="fab fa-linkedin-in"></i>
+    <span>-LinkedIn</span>
+  </a>
+</div>
+  </div>
+  <div class="footer-bottom">&copy; 2025 HeartShare. All Rights Reserved.</div>
+</footer>
+
+<script>
+const fadeElements = document.querySelectorAll(".fade-in");
+const appear = () => { fadeElements.forEach(el => { const pos = el.getBoundingClientRect().top; if(pos < window.innerHeight - 100) el.classList.add("show"); }); };
+window.addEventListener("scroll", appear);
+appear();
+const navLinks = document.querySelectorAll("nav a");
+navLinks.forEach(link => { if(link.href === window.location.href) link.classList.add("active"); });
+</script>
+
+</body>
+</html>

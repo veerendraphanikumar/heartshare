@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Work - HeartShare</title>
+<link rel="icon" href="js/donateform.png" type="image/png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+<style>
+
+body {
+  margin:0;
+  padding:0;
+  font-family: Arial, sans-serif;
+  background:rgb(249, 249, 249);
+  color:rgb(51, 51, 51);
+  line-height:1.6;
+  box-sizing:border-box;
+}
+a { text-decoration:none; }
+h1,h2,h3,h4,h5,h6 { margin:0; padding:0; }
+
+
+header {
+  background:rgb(127, 212, 219);
+  padding:15px 0;
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top:0;
+  z-index:100;
+}
+header .container {
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:0 20px;
+}
+header .logo {
+  display:flex;
+  align-items:center;
+  font-size:24px;
+  font-weight:bold;
+  color:rgb(51, 51, 51);
+}
+header .logo img {
+  width:50px;
+  height:50px;
+  margin-right:10px;
+  border-radius:8px;
+}
+header nav a {
+  margin-left:20px;
+  color:rgb(51, 51, 51);
+  font-weight:500;
+  transition:0.3s;
+}
+header nav a:hover,
+header nav a.active {
+  color:rgb(231, 76, 60);
+  transform: scale(1.1);
+}
+
+
+.section {
+  padding:60px 20px;
+  text-align: center;
+}
+.project-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+  margin-top:30px;
+  max-width:1200px;
+  margin-left:auto;
+  margin-right:auto;
+}
+.project-card {
+  background:rgb(241, 236, 236);
+  border-radius:10px;
+  overflow:hidden;
+  padding-bottom:15px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align:center;
+}
+.project-card:hover {
+  transform:translateY(-8px);
+  box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+.project-card img {
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  transition: transform 0.4s ease;
+}
+.project-card:hover img {
+  transform:scale(1.08);
+}
+.project-card h3 {
+  margin:12px 0;
+  color:rgb(42, 127, 98);
+  font-size:1.3rem;
+}
+.project-card p {
+  color:rgb(85, 85, 85);
+  font-size:0.95rem;
+  margin-bottom:15px;
+}
+
+footer {
+  background:rgb(51, 51, 51);
+  color:rgb(255, 255, 255);
+  padding:30px 20px;
+}
+.footer-container {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  max-width:1200px;
+  margin:auto;
+}
+.footer-container div {
+  flex:1 1 200px;
+  margin:10px;
+}
+.footer-container h3 {
+  margin-bottom:15px;
+}
+.footer-container a {
+  color:rgb(255, 255, 255);
+  display:block;
+  margin:5px 0;
+}
+.footer-container a:hover { 
+  text-decoration:underline; 
+}
+.footer-social i {
+  margin-right:8px;
+}
+.footer-bottom {
+  text-align:center;
+  margin-top:30px;
+  border-top:1px solid oklch(44.953% 0.00005 271.152);
+  padding-top:15px;
+  font-size:14px;
+}
+
+
+@media(max-width:768px) {
+  header .container { 
+    flex-direction:column; 
+    gap:15px; 
+  }
+  header nav a { 
+    margin-left:0; 
+    margin-right:10px; 
+  }
+  .project-grid {
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:480px) {
+  header .logo span { font-size:18px; }
+  header nav a { font-size:14px; }
+  .project-grid {
+    grid-template-columns:1fr;
+  }
+  .project-card img {
+    height:150px;
+  }
+}
+</style>
+</head>
+<body>
+
+
+<header>
+  <div class="container">
+    <div class="logo">
+      <img src="js/navimage.jpg" alt="HeartShare Logo">
+      <span>HeartShare</span>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="our-work.html" class="active">Our Work</a>
+      <a href="donate.html">Donate</a>
+      <a href="get-involved.html">Get Involved</a>
+    </nav>
+  </div>
+</header>
+
+
+<section class="section">
+  <h2>Our Work</h2>
+  <div class="project-grid">
+    <div class="project-card">
+      <h3>Clean Water Initiative</h3>
+      <img src="https://www.humanitynhealth.org/wp-content/uploads/Clean-water-sanitation-hygiene-1.png" alt="Clean Water Initiative">
+      <p>Provided clean water to 2,000 families.</p>
+    </div>
+    <div class="project-card">
+      <h3>Education Support</h3>
+      <img src="https://libapps-au.s3-ap-southeast-2.amazonaws.com/accounts/31192/images/Education_Support_Home.png" alt="Education Support">
+      <p>Scholarships for 500 children.</p>
+    </div>
+    <div class="project-card">
+      <h3>Healthcare Outreach</h3>
+      <img src="https://trinitycarefoundation.org/wp-content/uploads/2019/04/oh2.jpg" alt="Healthcare Outreach">
+      <p>Medical camps in rural areas.</p>
+    </div>
+    <div class="project-card">
+      <h3>Food Distribution</h3>
+      <img src="https://tse4.mm.bing.net/th/id/OIP.xwqR1r2PgCMFfashUGuTpgHaE7?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Food Distribution">
+      <p>Provided meals to 1,500 underprivileged families.</p>
+    </div>
+    <div class="project-card">
+      <h3>Tree Plantation Drive</h3>
+      <img src="https://th.bing.com/th/id/OIP.jyiJsPXvhAebhOK1qYOP3wAAAA?w=247&h=193&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Tree Plantation Drive">
+      <p>Planted over 2,000 trees across local communities.</p>
+    </div>
+    <div class="project-card">
+      <h3>Clothing Drive</h3>
+      <img src="https://www.liveenhanced.com/wp-content/uploads/2023/04/Donate-Clothes-3-scaled.jpeg" alt="Clothing Drive">
+      <p>Distributed clothes to 800 families.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-container">
+    <div>
+      <h3>About HeartShare</h3>
+      <p>We are dedicated to making a difference in the lives of those in need. Each contribution helps us provide essentials, education, and support to under served communities.</p>
+    </div>
+    <div>
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="our-work.html">Our Work</a>
+      <a href="donate.html">Donate</a>
+      <a href="get-involved.html">Get Involved</a>
+    </div>
+    <div>
+      <h3>Follow Us</h3>
+      <a href="#"><i class="fab fa-facebook-f"></i> Facebook</a>
+      <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+      <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+      <a href="#"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+    </div>
+  </div>
+  <div class="footer-bottom">&copy; 2025 HeartShare. All Rights Reserved.</div>
+</footer>
+
+</body>
+</html>
